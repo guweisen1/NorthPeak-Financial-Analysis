@@ -1,0 +1,16 @@
+Tx_ID,Date,Category,Item_Description,Qty,Unit_Price,Total_Amount,Payment_Status,Notes
+TX-3001,07/03/2026,Sales,Power Rack,18,$5000,$90000.00,On Account,CrossFit box setup
+TX-3002,2026-Jul-09,Inventory,Bumper Plates Bulk,60,$200,$12000,Unpaid,Supplier order
+TX-3003,15-Jul-26,Expense,Warehouse Rent,1,$15000,15000,Paid,Jul Rent
+TX-3004,07/18/2026,Sales,"Service - Assembly ",15,$1500,$22500.00,On Acc,Gym package setup
+TX-3005,1/22/26,Sales,Olympic Barbell Set,40,1500 CAD,$60000.00,Paid,Bulk retail
+TX-3006,08/02/2026,Expense,Salaries,1,$20000,20000.00,Paid,Jul Admin/Sales
+TX-3004,07/18/2026,Sales,"Service - Assembly ",15,$1500,$22500.00,On Acc,Gym package setup
+TX-3007,08-Aug-2026,Sales,Power Rack,16,$5000,$80000.00,Paid,Cash clearance
+TX-3008,08/15/26,Expense,Marketing,1,$2000.00,2000,Paid,Fall catalog ads
+TX-3009,2026-Aug-22,Sales,Olympic Barbell Set,35,$1500,$52500.00,On Account,Local clubs
+TX-3010,09/01/2026,Expense,Utilities,1,$1125,$1125.00,Unpaid,Aug utilities bill
+TX-3011,09/12/2026,Sales,Service - Delivery,15,$1500,$22500.00,Paid,Regional drop-off
+TX-3012,20-Sep-26,Inventory,Power Racks Batch,25,$3000,$75000,Unpaid,Fall purchase
+TX-3013,09/25/2026,Sales,Power Rack,16,$5000,$80000.00,On Account,Private training facility
+TX-3014,2026-Sep-30,Sales,Olympic Barbell Set,25,$1500,$37500.00,Paid,Autumn sale

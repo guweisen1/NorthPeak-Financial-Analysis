@@ -1,0 +1,18 @@
+Tx_ID,Date,Category,Item_Description,Qty,Unit_Price,Total_Amount,Payment_Status,Notes
+TX-4001,10/04/2026,Sales,Power Rack,12,$5000,$60000.00,On Account,Year-end expansion
+TX-4002,2026-Oct-10,Inventory,Barbell Sets Bulk,40,$1000,$40000,Unpaid,Holiday stock
+TX-4003,15-Oct-26,Expense,Warehouse Rent,1,$15000,15000,Paid,Oct Rent
+TX-4004,10/18/2026,Sales,"Service - Installation ",10,$1500,$15000.00,On Acc,Commercial fit-out
+TX-4005,2026/10/25,Sales,Olympic Barbell Set,25,1500 CAD,$37500.00,Paid,Holiday prep sale
+TX-4006,11/02/2026,Expense,Salaries,1,$20000,20000.00,Paid,Oct Admin/Sales
+TX-4002,2026-Oct-10,Inventory,Barbell Sets Bulk,40,$1000,$40000,Unpaid,Holiday stock
+TX-4007,11-Nov-2026,Sales,Power Rack,14,$5000,$70000.00,Paid,Black Friday event
+TX-4008,11/15/26,Expense,Marketing,1,$2000.00,2000,Paid,Holiday marketing push
+TX-4009,2026-Nov-22,Sales,Olympic Barbell Set,30,$1500,$45000.00,On Account,Regional dealers
+TX-4010,12/01/2026,Expense,Utilities,1,$1125,$1125.00,Unpaid,Nov utilities bill
+TX-4011,12/10/2026,Sales,Service - Delivery,12,$1500,$18000.00,Paid,Year-end deliveries
+TX-4012,18-Dec-26,Loan_Principal,Bank Term Loan,1,$40000,$40000.00,Paid,Annual principal repayment
+TX-4013,12/22/2026,Expense,Interest_Expense,1,$12000,$12000.00,Paid,Annual loan interest
+TX-4014,12/28/2026,Sales,Power Rack,14,$5000,$70000.00,On Account,Year-end close order
+TX-4015,2026-Dec-30,Sales,Olympic Barbell Set,25,$1500,$37500.00,Paid,Year-end retail push
+TX-4016,12/31/2026,Expense,Dividends_Paid,1,$30000,$30000.00,Paid,Annual cash dividend

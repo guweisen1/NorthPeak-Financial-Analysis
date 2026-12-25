@@ -1,0 +1,17 @@
+Tx_ID,Date,Category,Item_Description,Qty,Unit_Price,Total_Amount,Payment_Status,Notes
+TX-1001,01/05/2026,Sales,Power Rack,2,$5000.00,$10000.00,Paid,Cash sale
+TX-1002,2026-Jan-08,Sales,Olympic Barbell Set,3,1500 CAD,$4500.00,On Account,Client: Metro Gym
+TX-1003,12-Jan-26,Expense,Warehouse Rent,1,$15000,15000,Paid,Jan Rent
+TX-1004,01/15/2026,Sales,"Service - Installation ",5,$1500,$7500.00,On Account,Site build out
+TX-1005,1/18/26,Inventory,Bumper Plates Bulk,50,$200,$10000.00,Unpaid,Supplier invoice
+TX-1006,2026/01/20,Expense,Salaries,1,$20000,20000.00,Paid,Jan Admin/Sales
+TX-1002,2026-Jan-08,Sales,Olympic Barbell Set,3,1500 CAD,$4500.00,On Account,Client: Metro Gym
+TX-1007,02/02/2026,Sales,Power Rack,1,$5000,$5000.00,Paid,Cash
+TX-1008,02-Feb-2026,Expense,Marketing,1,$2000.00,2000,Paid,Google Ads
+TX-1009,02/15/26,Sales,Service - Delivery,4,$1500,$6000.00,On Acc,Local transport
+TX-1010,2026-Mar-01,Expense,Utilities,1,$1250,$1250.00,Unpaid,Feb utilities bill
+TX-1011,03/10/2026,Sales,Olympic Barbell Set,2,$1500,$3000.00,Paid,Cash sale
+TX-1012,15-Mar-26,Inventory,Power Racks Batch,10,$3000,$30000,Unpaid,Purchase on account
+TX-1013,03/22/2026,Expense,Insurance,1,$4500,$4500.00,Paid,Q1 Insurance
+TX-1014,03/28/2026,Sales,Power Rack,3,$5000,$15000.00,On Account,CrossFit affiliate
+TX-1015,2026-Mar-30,Expense,Warehouse Rent,1,$15000,15000,Paid,Mar Rent
